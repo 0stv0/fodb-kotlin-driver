@@ -1,6 +1,6 @@
 # fodb-kotlin-driver
 
-Kotlin client for [FODB](../fodb), a key-value database with typed values and a custom binary TCP protocol.
+Kotlin client for [FODB](https://github.com/0stv0/fodb), a key-value database with typed values and a custom binary TCP protocol.
 
 ## Requirements
 
